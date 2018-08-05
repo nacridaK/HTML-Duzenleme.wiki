@@ -3,6 +3,11 @@
 * Yazılım diğer tablolara göre adapte edilecek.
 * Puan durumuna göre grup puan tablosunu otomatik olarak sıralayabilecek.
 
+## v0.6 - 5 Ağustos 2018
+
+* Oyuncular tablosuna var olmayan bir oyuncu eklenebiliyor ve var olan bir oyuncu silinebiliyor.
+* Ufak değişiklikler yapıldı.
+
 ## v0.3 - 4 Ağustos 2018
 
 * Yazılım sadece organizasyona ait HTML kodlarının bulunduğu mesajda çalışıyor.
