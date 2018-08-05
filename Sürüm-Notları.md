@@ -16,7 +16,7 @@
 * ComboBox yardımıyla düzenlenmek istenen tablo seçiliyor ve seçilen tablo DataGridView kontrolüne aktarılıyor.
 * DataGridView aracılığıyla düzenlenen HTML kodu, panoya kopyala butonu yardımıyla panoya kopyalanıyor. Ardından çıkan MessageBox penceresi aracılığıyla isteğe bağlı olarak favori tarayıcıda mesaj düzenleme alanını açabiliyor.
 
-## v0.0.1 - 3 Ağustos 2018
+## v0.1 - 3 Ağustos 2018
 
 * Herhangi bir mesaja ait HTML kodu, ilgili mesajın numarası yazılıma girilerek alınabiliyor.
 * Yukarıdaki HTML koduyla birlikte mesajı kimin yazdığının bilgisi de alınabiliyor.
