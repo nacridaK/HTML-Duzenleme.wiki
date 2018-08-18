@@ -1,7 +1,18 @@
 ## Gelecek Sürüm Planları
 
+* Oyuncu tablosu doldururken başvuru mesajından sürükle bırak yapılarak hızlı doldurma sağlanabilir.
+* Steam Kimliği girerken kimliğe göre otomatik adres oluşturması konusunda çalışılabilir.
 * Yazılım diğer tablolara göre adapte edilecek.
-* Puan durumuna göre grup puan tablosunu otomatik olarak sıralayabilecek.
+* Puan durumuna göre puan tablosu otomatik olarak sıralanabilecek.
+
+## v0.8 - 19 Ağustos 2018
+
+* Yazılım puan tablosuna adapte edildi, konuda bulunan puan tabloları yazılıma aktarılıyor.
+* Her tablo kendine ait DataGridView üzerinde görülecek.
+* Grup oyuncularını oyuncu tablosundaki verilere göre güncelleştirme mümkün.
+* Oyuncu tablosunda takım değiştirildiğinde otomatik olarak arma da değiştiriliyor.
+* Oyuncu tablosunu düzenlerken oluşan hatalar düzeltildi.
+* Tabloları ve satırlarını algılama ve parçalama algoritmasında önemli ölçüde iyileştirme yapıldı, büyük bir bölümü kendi sınıflarına taındı.
 
 ## v0.6 - 5 Ağustos 2018
 
