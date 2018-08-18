@@ -7,6 +7,7 @@
 
 ## v0.8 - 19 Ağustos 2018
 
+* HTMLAgilityPack başvurusu güncellendi.
 * Yazılım puan tablosuna adapte edildi, konuda bulunan puan tabloları yazılıma aktarılıyor.
 * Her tablo kendine ait DataGridView üzerinde görülecek.
 * Grup oyuncularını oyuncu tablosundaki verilere göre güncelleştirme mümkün.
