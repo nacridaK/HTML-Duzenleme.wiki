@@ -1,9 +1,18 @@
 ## Gelecek Sürüm Planları
 
 * Oyuncu tablosu doldururken başvuru mesajından sürükle bırak yapılarak hızlı doldurma sağlanabilir.
-* Steam Kimliği girerken kimliğe göre otomatik adres oluşturması konusunda çalışılabilir.
-* Yazılım diğer tablolara göre adapte edilecek.
-* Puan durumuna göre puan tablosu otomatik olarak sıralanabilecek.
+
+## Bilinen Hatalar
+
+* Oyuncu tablosuna veri girilirken veri kaybı yaşanıyor.
+
+## v1.3 - 22 Ağustos 2018
+
+* Yazılım tüm tablolara adapte edildi.
+* Oyuncu tablosundaki kullanıcı ve takım adları ComboBox yardımıyla seçiliyor. Kullanıcı ComboBox'ı başvuru konusundaki mesajı olan üyelerden, takım ComboBox'u site sunucusuna yüklenmiş armalardan besleniyor.
+* Steam Adı sütununa Steam64 ID ya da Steam Profil adresi girilebilir, girişe göre otomatik Steam ID bulunuyor.
+* Oyuncu tablosundaki satır güncellendiğinde diğer tablolarda o satırla ilişkili tüm satırlar güncelleniyor
+* Puan tablosu sıralaması otomatik olarak yapılıyor ve kaydediliyor.
 
 ## v0.8 - 19 Ağustos 2018
 
