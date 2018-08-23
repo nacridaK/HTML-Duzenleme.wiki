@@ -1,10 +1,17 @@
 ## Gelecek Sürüm Planları
 
 * Oyuncu tablosu doldururken başvuru mesajından sürükle bırak yapılarak hızlı doldurma sağlanabilir.
+* Oyuncu tablosuna veri ekleme tuşu eklenebilir.
+* Maç fotoğrafları yazılım kullanılarak eklenebilir.
 
 ## Bilinen Hatalar
 
 * Oyuncu tablosuna veri girilirken veri kaybı yaşanıyor.
+
+## v1.5 - 23 Ağustos 2018
+
+* Oyuncu tablosuna veri girdikten sonra girilen veriyi HTML kodu olarak kaydetmiyordu, düzeltildi.
+* Oyuncu tablosuna veri ekleme tuşu kaldırıldı, tablodaki boş satırı kullanarak girdi yapılabilir.
 
 ## v1.3 - 22 Ağustos 2018
 
